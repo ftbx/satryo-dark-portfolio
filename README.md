@@ -1,50 +1,60 @@
-# Satryo — Dark Developer Portfolio
+# Satryo — Developer Portfolio
 
-Personal branding and project portfolio built with React, Vite, Tailwind CSS v4, and Lucide React.
-
-## Requirements
-- Node.js 20.19+ or 22.12+
-- npm
+Personal portfolio website built with React, Vite, Tailwind CSS, and Lucide icons.
 
 ## Run locally
+
+Requirements: Node.js 20 or later and npm.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite (usually http://localhost:5173).
+Open the local URL printed by Vite.
 
-## Production build
+## Build for production
 
 ```bash
 npm run build
 npm run preview
 ```
 
-The production website is generated in the `dist/` folder.
+The production files are generated in `dist/`.
+
+## Deploy to GitHub Pages
+
+This repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`.
+
+1. Push the project to the `main` branch.
+2. Open the repository on GitHub.
+3. Go to **Settings → Pages**.
+4. Under **Build and deployment**, choose **GitHub Actions** as the source.
+5. Open the **Actions** tab and confirm that **Deploy portfolio to GitHub Pages** completes successfully.
+
+The site will be published at:
+
+`https://ftbx.github.io/satryo-dark-portfolio/`
+
+The Vite base path is configured automatically for GitHub Actions. Local development continues to use `/`.
 
 ## Before publishing
 
-Update these placeholders in `src/App.jsx`:
-- `your-email@example.com`
-- `https://github.com/your-username`
-- `https://linkedin.com/in/your-username`
+Review the project descriptions and progress labels so they reflect the latest state of your work. The portfolio currently links to the GitHub profile `ftbx` and this repository. Add an email or other social links only when you are ready to make them public.
 
-Also review your profile, skills, project descriptions, and project status so the portfolio accurately reflects your work.
 
-## Deploy
+## Update the existing GitHub repository (Windows PowerShell)
 
-### Vercel
-1. Push this project to a GitHub repository.
-2. Import that repository in Vercel.
-3. Use `npm run build` as the build command.
-4. Use `dist` as the output directory.
-5. Deploy.
+After extracting this update into your existing project folder and replacing the matching files:
 
-### Cloudflare Pages
-1. Push this project to GitHub.
-2. Create a Pages project and connect the repository.
-3. Set build command to `npm run build`.
-4. Set build output directory to `dist`.
-5. Deploy.
+```powershell
+cd D:\wkq\satryo-dark-portfolio
+npm install
+npm run dev
+git status
+git add .
+git commit -m "Improve portfolio and configure GitHub Pages"
+git push origin main
+```
+
+The `.git` directory in your existing project should remain in place. Do not replace it with a different repository history.
