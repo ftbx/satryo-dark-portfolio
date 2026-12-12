@@ -1,6 +1,6 @@
 # Satryo — Developer Portfolio
 
-Personal portfolio website built with React, Vite, Tailwind CSS, and Lucide icons.
+Personal portfolio website built with React, Vite, Tailwind CSS, Lucide icons, and GSAP (`@gsap/react`, ScrollTrigger, ScrollToPlugin, SplitText, ScrambleTextPlugin, DrawSVGPlugin, Flip).
 
 ## Run locally
 
